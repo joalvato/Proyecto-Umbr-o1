@@ -1,0 +1,169 @@
+/* css de inicio */
+* {
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Amarante", serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("../multimedia/image/cueva2.jpg");
+  /* imagen de fondo de la pagina */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Navbar */
+.navbar {
+  background-color: none;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+}
+
+/* Ocultar el checkbox */
+#menu-vela {
+  display: none;
+}
+
+/* vela */
+.menu-icon {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.menu-icon img {
+  width: 90px;
+  filter: brightness(1.2);
+}
+
+/* Menú desplegable*/
+.nav-links {
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  background-color: #ffffff;
+  position: absolute;
+  top: 100%;
+  right: 2rem;
+  width: 150px;
+  z-index: 999;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.nav-links li {
+  border-bottom: 1px solid #444;
+}
+
+.nav-links a {
+  display: block;
+  padding: 10px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+/* Mostrar el menú y ocultarlo*/
+#menu-vela:checked+.menu-icon+.nav-links {
+  display: flex;
+}
+
+/* persona lenguaje de senas */
+.flotante {
+  position: fixed;
+  top: 50%;                 
+  left: 20px;               
+  transform: translateY(-50%); 
+  z-index: 9999;
+}
+
+.flotante img {
+  max-width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cerrar-boton {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Secciones ................................................................................................*/
+.seccion {
+  padding: 9rem;
+  padding-left: 20px;
+  text-align: center;
+}
+
+/*seccion inicio */
+#seccion1 {
+  /* background-color: #0596A6; */
+  color: #ffffff; /
+}
+
+/* seccion galeria */
+#seccion2 {
+  /* background-color: #F2A007; */
+  color: #ffffff; 
+}
+
+/* seccion personajes */
+#seccion3 {
+  /*background-color: #05F2F2; */
+  color: #ffffff; 
+}
+
+.mensaje-globo {
+  display: none; 
+  position: absolute;
+  top: 50%;
+  left: 110%;
+  transform: translateY(-50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  font-size: 20px;
+  max-width: 250px;
+  color: #333;
+}
+
+.cerrar-mensaje {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: red;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 5px;
+  margin-top: auto;
+  position: auto;
+  bottom: 0;
+  width: 100%;
+}

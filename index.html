@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amarante&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umbrío</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <!-- oculta el menú -->
+        <input type="checkbox" id="menu-vela" />
+
+        <!-- Imagen como botón del menú -->
+        <label for="menu-vela" class="menu-icon">
+          <img src="multimedia/image/vela.png" alt="Menú" />
+        </label>
+
+        <!-- Menú desplegable -->
+        <ul class="nav-links">
+          <li><a href="#seccion1">Inicio</a></li>
+          <li><a href="#seccion2">Galería</a></li>
+          <li><a href="#seccion3">Personajes</a></li>
+          <li><a href="#seccion4">Juego</a></li>
+          <li><a href="#seccion5">Equipos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="seccion1" class="seccion">
+        <h2>Inicio</h2>
+        <p>Bienvenido a Umbrío.</p>
+      </section>
+
+      <section id="seccion2" class="seccion">
+        <h2>Galería</h2>
+        <p>Explora las maravillas ocultas de Tunja.</p>
+      </section>
+
+      <section id="seccion3" class="seccion">
+        <h2>Personajes</h2>
+        <p>Conoce a Noah, Simón y el Sombrerón.</p>
+      </section> 
+
+    </main>
+
+    <footer>© 2025 Colombia Mágica</footer>
+
+    <div id="imagen-flotante" class="flotante">
+      <img src="multimedia/image/persona.jpg" alt="Imagen flotante" id="btnLengua" />
+
+      <div class="mensaje-globo" id="globoMensaje">
+        Esta página cuenta con lengua de señas Colombiana.
+
+        <button class="cerrar-mensaje" id="cerrarGlobo">X</button>
+      </div>
+      <!-- Botón para cerrar solo la imagen -->
+      <button onclick="cerrarImagen()" class="cerrar-boton">✕</button>
+    </div>
+    <script src="js/funciones.js"></script>
+  </body>
+</html>
